@@ -22,7 +22,7 @@ RUN \
     && apk add --no-cache \
         git=2.54.1-r0 \
         icu-data-full=78.1-r0 \
-        nginx=1.30.8-r2 \
+        nginx=1.30.9-r0 \
         nodejs=24.22.3-r0 \
         npm=11.12.1-r0 \
         openssh-client-default=10.3_p1-r2 \
