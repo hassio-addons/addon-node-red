@@ -26,7 +26,7 @@
     "node-red-contrib-time-range-switch": "1.2.0",
     "node-red-node-base64": "1.0.0",
     "node-red-node-email": "5.2.5",
-    "node-red-node-feedparser": "1.0.7",
+    "node-red-node-feedparser": "1.0.8",
     "node-red-node-ping": "0.3.3",
     "node-red-node-random": "0.4.1",
     "node-red-node-serialport": "2.0.3",
