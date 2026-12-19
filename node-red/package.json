@@ -12,7 +12,7 @@
   "dependencies": {
     "bcryptjs": "3.0.3",
     "js-yaml": "5.6.1",
-    "node-red": "5.0.9",
+    "node-red": "5.0.12",
     "node-red-contrib-bigtimer": "2.8.6",
     "node-red-contrib-cast": "0.2.17",
     "node-red-contrib-counter": "0.1.6",
