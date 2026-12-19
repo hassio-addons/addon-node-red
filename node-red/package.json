@@ -29,7 +29,7 @@
     "node-red-node-feedparser": "1.0.7",
     "node-red-node-ping": "0.3.3",
     "node-red-node-random": "0.4.1",
-    "node-red-node-serialport": "2.0.3",
+    "node-red-node-serialport": "2.1.1",
     "node-red-node-smooth": "0.1.2",
     "node-red-node-suncalc": "1.2.0",
     "@node-red-contrib-themes/theme-collection": "5.0.1",
